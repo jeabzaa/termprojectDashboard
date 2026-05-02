@@ -1,6 +1,6 @@
 package org.suthaphas.termprojectdashboard.models;
 
-public class PaymentResponse {
+public class PaymentMonthly{
     private String summaryId;
     private String period;
     private String periodType;
